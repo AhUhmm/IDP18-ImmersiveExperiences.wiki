@@ -7,8 +7,9 @@
 
 **Links of the day:**
 
+[HotNinja Wifi Messages](https://blog.arduino.cc/2018/05/07/hot-ninja-messages-other-devices-using-wifi-ssids/)
 [AR Web / Google](https://www.blog.google/products/google-vr/augmented-reality-web-everyone/)
-[Why Web AR is a future] (https://medium.com/arjs/why-web-apps-are-the-future-of-augmented-reality-c503e796a0c5)
+[Why Web AR is a future](https://medium.com/arjs/why-web-apps-are-the-future-of-augmented-reality-c503e796a0c5)
 
 ///
 
