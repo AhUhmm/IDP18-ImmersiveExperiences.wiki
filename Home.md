@@ -5,7 +5,7 @@
 * Walk out: reflection on how AR would fit. We almost bodystormed to imagine how we would use different AR interfaces (e.g.: AR advertisements) in the environment close to us. 
 * Compile moodboards: we compiled 2, the first one focused on what is the model of augmented content that Google and artists are promoting and imagining, and another one with references to tools that allow to modify public places on a small scale. At this stage we were considering the idea of building a framework to experience what a public space fully packed with AR content would look like, and how we could interact with such space, but the first feedback actually pushed us in another direction: first try to figure out why someone would use AR in a public place. 
 
-Links of the day:
+**Links of the day:**
 
 [AR Web / Google](https://www.blog.google/products/google-vr/augmented-reality-web-everyone/)
 
