@@ -8,6 +8,7 @@
 **Links of the day:**
 
 [AR Web / Google](https://www.blog.google/products/google-vr/augmented-reality-web-everyone/)
+[Why Web AR is a future] (https://medium.com/arjs/why-web-apps-are-the-future-of-augmented-reality-c503e796a0c5)
 
 ///
 
