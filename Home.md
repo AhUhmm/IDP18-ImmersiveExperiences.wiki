@@ -22,3 +22,7 @@
 ![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/mood_1.png)
 
 ![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/ALL.jpg)
+
+![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/Brainstorm_01.jpg)
+
+![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/Brainstorm_02.jpg)
