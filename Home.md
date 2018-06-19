@@ -41,3 +41,4 @@ In a future filled with AR content in public places, how would AR vandalism and 
 One of the ways how to enable people to start contributing is on top of the public virtual view add private channels where people could share objects with one each other and overlay with them the layer of public information. The example we provided was a courtyard of the Institute where you can see the publicly available content there and also contribute and add content to different private channels.
 
 3. AWARENESS OF VIRTUAL OBJECTS IN PHYSICAL SPACE
+Nowadays the augmented reality is relying on another layer that people can experience it mostly through sight and to do that they need a screen in between. So what if we enhance the interaction between the physical world and the virtual one, making the objects from the two worlds aware of the presence of each other. And then what if people can experience the virtual world through other senses like haptic?
