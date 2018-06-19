@@ -33,7 +33,7 @@
 * Went out for a team walk and discussed the outcome of the brainstorm there. During the sharing session tried to stretch ideas more by asking questions "and then..". 
 * We also agreed on possible assumptions which couldn't be researched at the moment like in the possible future scenario we will have: a) the unified protocol to provide/access the AR content from every device. b) physical surfaces will be proprietary AR real estate. c) AR content will be experienced constantly.
 * We came up with three concepts that should be presented during the feedback session, we tried to raise different design questions with every concept.
-* All concepts are under the umbrella of question ** How might we enable people to start generating content in a physical/virtual space?**
+* All concepts are under the umbrella of question **How might we enable people to start generating content in a physical/virtual space?**
 1. INTRUSIVE AR
 In a future filled with AR content in public places, how would AR vandalism and AR spam look like? The concept explores emerging activities like how to interfere in the constant stream of virtual objects curated and provided by future infrastructure owners and companies. We also took a step further in a fiction and raised the question of what kind of possible future jobs like AR environment cleaners could appear.
 2. 
