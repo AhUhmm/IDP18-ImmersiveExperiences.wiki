@@ -79,8 +79,10 @@ Shared Experience:
 * In order to decide which set up we should build and test until Friday demo we divided into groups and did a desk research about the feasibility by checking resources about Unity, AR Kit, Ar Kit 2, a plugin released by Unity to test AR Kit 2 functionalities and to get more insights on experience itself by looking what kind of shared experience AR projects are already there and what are approaches of companies that have projects in this field. We identified few types of objects used in shared experience AR scenarios: 3D objects, Merged 3D and 2D objects (Snapchat Lens studio is using GIPHY API to place 2D GIFs into 3D scenes and the outcome is pretty interesting), dialog boxes that could be accessed through different media.
 * After the research, we went out for a team walk to test a running example of Unity Scene that allows us to draw with a particle system in 3D space.
 ![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/SpaceDrawings.gif)
+
 While trying the technology we saw potential in several aspects of possible future interactions and decided to go on with shared drawing experience.
 ![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/Setup%20for%20FRIDAY.jpg)
+
 * In the studio we defined 3 steps to check the feasibility of the future set up by dividing the work into 3 parts: 
 1. A shared scene, how can we achieve that two devices would share the same scene and see all manipulations live?
 2. A persistent scene, figure out do we need to use a physical object detection for anchoring the scene?
