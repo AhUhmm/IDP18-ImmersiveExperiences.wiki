@@ -68,3 +68,24 @@ Shared Experience:
 * [User-generated AR content / Snapchat / Lens Studio](https://lensstudio.snapchat.com/)
 * [Facebook Motion capture AR Costumes](https://next.reality.news/news/forget-face-masks-facebook-is-working-full-body-ar-camera-effects-0182404/)
 * [Reference project Reddit Place](http://sudoscript.com/reddit-place/)
+
+* The main task in the morning was to come up with one set up what we are going to build and test on Friday. We had a clear direction that we will work with shared experiences and explore that field and have few possibilities for setups:
+1. A dedicated virtual space for people for sharing the content. The main inspiration comes from a [sculpture in Rome](https://en.wikipedia.org/wiki/Pasquino) and probably this set up will be used during the final demo of the workshop.
+2. Simple drawing in the space and sharing the experience with others
+3. Leaving a drawing in a particular space and find it by someone else (requires using AR KIT 2 and persistent tracking)
+4. AR meet up where every person wears an augmented costume (just for fun but turns out [Facebook is about to do it](https://next.reality.news/news/forget-face-masks-facebook-is-working-full-body-ar-camera-effects-0182404/))
+
+
+
+ While having a broader concept about sharing experience generated few possible scenarios for a first prototype.
+CONCEPTS
+* Did desk research divided into two directions: TECH > AR KIT, UNITY PLUGIN for trying functionality AR KIT2. What kind of current projects are in the market and what is offered by companies like FACEBOOK SNAPCHAT APPLE GOOGLE. What kind of objects could be placed in a space and share with people? We identified AR Drawings / AR Objects / 3D Merged with 2D (Snapchat Lens Studio is using GIPHY API to place 2D GIFs into 3D scenes), Dialog boxes that could be accessed from other media.
+* TEAM WALK & Popcorns agreed on the final output for FRIDAY and 
+* feasibility check MVP CHUNKS - shared scene / persistent scene / how drawing function works in a unity SCENE.
+* After realising that AR KIT 2 could be a trouble as a set up we evaluated a possibility to use AR KIT 1.5 and create this setup 1ipad > Spacebrew > 2ipad
+
+Our further plan:
+- Test if the setup works
+- Refine
+- Take it out to the public and let people test it in the harbour
+- Present the set up on Friday in a backyard of our studio
