@@ -50,3 +50,8 @@ One of the ways how to enable people to start contributing is on top of the publ
 Nowadays the augmented reality is relying on another layer that people can experience it mostly through sight and to do that they need a screen in between. So what if we enhance the interaction between the physical world and the virtual one, making the objects from the two worlds aware of the presence of each other. And then what if people can experience the virtual world through other senses like haptic?
 
 ![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/Day_02_ALL.png)
+
+# Day 3
+
+**Links of the day:**
+* [Building your Unity game to an iOS device for testing](https://unity3d.com/learn/tutorials/topics/mobile-touch/building-your-unity-game-ios-device-testing)
