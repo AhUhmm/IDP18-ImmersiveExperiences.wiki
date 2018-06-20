@@ -60,11 +60,11 @@ UNITY / AR KIT / AR KIT 2:
 * [What’s new in Unity ARKit Plugin for ARKit 2 - Unity Blog](https://blogs.unity3d.com/2018/06/14/whats-new-in-unity-arkit-plugin-for-arkit-2/)
 * [ARWorldMap Shareable World](https://developer.apple.com/documentation/arkit/arworldmap?language=objc)
 * [Ar Shared Experience](https://github.com/Unity-Technologies/SharedSpheres)
-* [Unity realeases a plugin to try AR KIT 2] (https://mobile-ar.reality.news/news/unity-gives-developers-keys-arkit-2-0-capabilities-via-updated-plugin-0185285/)
+* [Unity realeases a plugin to try AR KIT 2](https://mobile-ar.reality.news/news/unity-gives-developers-keys-arkit-2-0-capabilities-via-updated-plugin-0185285/)
 
 Shared Experience:
 * [USDZ Universal format for AR](https://www.pcmag.com/news/361574/usdz-apples-new-file-format-for-augmented-reality-explaine)
 * [USDZ Universal format for AR](https://arcritic.com/2089/usdz-file-format/)
-* [User-generated AR content / Snapchat / Lens Studio] (https://lensstudio.snapchat.com/)
+* [User-generated AR content / Snapchat / Lens Studio](https://lensstudio.snapchat.com/)
 * [Facebook Motion capture AR Costumes](https://next.reality.news/news/forget-face-masks-facebook-is-working-full-body-ar-camera-effects-0182404/)
-* [Reference project Reddit Place] (http://sudoscript.com/reddit-place/)
+* [Reference project Reddit Place](http://sudoscript.com/reddit-place/)
