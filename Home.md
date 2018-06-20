@@ -75,7 +75,7 @@ Shared Experience:
 3. Leaving a drawing in a particular space and find it by someone else (requires using AR KIT 2 and persistent tracking)
 4. AR meet up where every person wears an augmented costume (just for fun but turns out [Facebook is about to do it](https://next.reality.news/news/forget-face-masks-facebook-is-working-full-body-ar-camera-effects-0182404/))
 
-![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/Morning_Setups.jpg)
+![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/Morning%20Setups.jpg)
 
 
 
