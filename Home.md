@@ -55,3 +55,4 @@ Nowadays the augmented reality is relying on another layer that people can exper
 
 **Links of the day:**
 * [Building your Unity game to an iOS device for testing](https://unity3d.com/learn/tutorials/topics/mobile-touch/building-your-unity-game-ios-device-testing)
+* [What’s new in Unity ARKit Plugin for ARKit 2 - Unity Blog](https://blogs.unity3d.com/2018/06/14/whats-new-in-unity-arkit-plugin-for-arkit-2/)
