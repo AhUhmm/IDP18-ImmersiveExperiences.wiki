@@ -2,19 +2,26 @@ The plan for Thursday morning was clear - debugging the script and finalise the 
 
 Our biggest questions we were trying to solve today:
 
-1.[Event listeners in Unity](https://forum.unity.com/threads/how-to-addlistener-featuring-an-argument.266934/)
+1. [Event listeners in Unity](https://forum.unity.com/threads/how-to-addlistener-featuring-an-argument.266934/)
 
-2.[TEST](https://forum.unity.com/threads/how-to-addlistener-featuring-an-argument.266934/)
+2. [TEST](https://forum.unity.com/threads/how-to-addlistener-featuring-an-argument.266934/)
 
-3.[TEST](https://forum.unity.com/threads/how-to-addlistener-featuring-an-argument.266934/)
+3. [TEST](https://forum.unity.com/threads/how-to-addlistener-featuring-an-argument.266934/)
 
 ![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/popcourse.gif)
 
-** So how everything will work? **
+** Short description of how everything will work: **
 
-The prototype for Friday will be a shared AR scene where people will be able to draw in a 3D space by using a particle system and see live what others are drawing in the same physical space. 
+The prototype for Friday will be a shared AR scene where people will be able to draw in a 3D space by using a particle system and see live what others are drawing in the same physical space. The AR scene will be created in Unity using [ARKitPlugin](https://bitbucket.org/Unity-Technologies/unity-arkit-plugin). In order to share the scene within a group of several devices, we will use [Spacebrew](www.spacebrew.cc). By using those tools we will be able to share the position(x,y,z) and colour(rgba) of recently created particles and see it with other devices. 
 
 ![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/Day_04_04.jpg)
+
+** A description of how the code works: **
+
+
+
+
+
 
 
 
