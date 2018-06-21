@@ -1,0 +1,28 @@
+# Day 1
+
+* Desk research and personal inspiration
+* Share references among us and talked about possible tools. We almost made the mistake of focusing on which tool to use, before having a clear idea, then moved back. 
+* Walk out: reflection on how AR would fit. We almost body stormed to imagine how we would use different AR interfaces (e.g.: AR advertisements) in the environment close to us. 
+* Compile mood boards: we compiled 2, the first one focused on what is the model of augmented content that Google and artists are promoting and imagining, and another one with references to tools that allow modifying public places on a small scale. At this stage we were considering the idea of building a framework to experience what a public space fully packed with AR content would look like, and how we could interact with such space, but the first feedback actually pushed us in another direction: first try to figure out why someone would use AR in a public place. 
+
+**Links of the day:**
+
+[HotNinja Wifi Messages](https://blog.arduino.cc/2018/05/07/hot-ninja-messages-other-devices-using-wifi-ssids/)
+
+[AR Web / Google](https://www.blog.google/products/google-vr/augmented-reality-web-everyone/)
+
+[Why Web AR is a future](https://medium.com/arjs/why-web-apps-are-the-future-of-augmented-reality-c503e796a0c5)
+
+[AR Experiments w Google](https://experiments.withgoogle.com/collection/ar)
+
+///
+
+![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/mood_2.png)
+
+![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/mood_1.png)
+
+![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/ALL.jpg)
+
+![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/Brainstorm_01.jpg)
+
+![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/Brainstorm_02.jpg)
