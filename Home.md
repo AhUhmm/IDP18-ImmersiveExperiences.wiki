@@ -93,8 +93,6 @@ Shared Experience:
 
 While trying the technology we saw potential in several aspects of possible future interactions and decided to go on with shared drawing experience.
 
-![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/Setup%20for%20FRIDAY.jpg)
-
 * In the studio we defined 3 steps to check the feasibility of the future set up by dividing the work into 3 parts: 
 1. A shared scene, how can we achieve that two devices would share the same scene and see all manipulations live?
 2. A persistent scene, figure out do we need to use a physical object detection for anchoring the scene?
