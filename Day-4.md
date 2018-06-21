@@ -2,11 +2,13 @@ The plan for Thursday morning was clear - debugging the script and finalise the 
 
 **Our biggest questions we solved today:**
 
-1. Serialize particle position and parse it back.
+1. **Camera access/authorization**
 
-2. [Event listeners in Unity](https://forum.unity.com/threads/how-to-addlistener-featuring-an-argument.266934/)
+2. **Serialize particle position and parse it back.**
 
-   To detect the change of color we had to add one Event listener on the Setup function of the ParticlePainter.cs 
+3. **Event listeners in Unity**
+
+   To detect the change of color we had to add one [Event listener](https://forum.unity.com/threads/how-to-addlistener-featuring-an-argument.266934/) on the Setup function of the ParticlePainter.cs 
 at line 33. That's because the color of the particle systems gets updated in another script when onValueChanged event occurs. 
    ```C#
    colorPicker.onValueChanged.AddListener(delegate{SendColor();});
@@ -15,7 +17,8 @@ at line 33. That's because the color of the particle systems gets updated in ano
 
    For further info about Events and delegates look [here](https://unity3d.com/learn/tutorials/topics/scripting/delegates?playlist=17117) and [here](https://docs.unity3d.com/ScriptReference/Events.UnityAction.html)
 
-3. **Serialize color to spacebrew, and parse it back.**
+4. **Serialize color to spacebrew, and parse it back.**
+   
    The function called in the event listener convert the RGBA values of the color into a String, and pass it to the Spacebrew event to be published.
    ```C#
    void SendColor() {
@@ -30,19 +33,21 @@ at line 33. That's because the color of the particle systems gets updated in ano
         se.SendColor(colorToSend.ToString());
     }
    ```
-   When received on a Spacebrew subscriber, the string is parsed to a Vector4
+   When received on a Spacebrew subscriber, the string is parsed to a Vector4 inside the SpacebrewEvents script:
    ```C#
    if (_msg.name == "colorDown") {
-			//change otherColor
-			string[] values = _msg.value.Split(' '); //split the string with the position of particle in 3 values x,y,z
-			Color otherColor = new Vector4(float.Parse(values[0]), float.Parse(values[1]), float.Parse(values[2]), float.Parse(values[3])); //create the new Vector3 particle
-			GameObject pp = GameObject.Find("ParticlePainter");
-            ParticlePainter pps = pp.GetComponent <ParticlePainter> ();
-			pps.ChangeOtherColor(otherColor);
-		}
+        //change otherColor
+        string[] values = _msg.value.Split(' '); //split the string with the position of particle in 4 values r,g,b,a
+        Color otherColor = new Vector4(float.Parse(values[0]), float.Parse(values[1]), float.Parse(values[2]), 
+        float.Parse(values[3])); //create the new Vector4 particle
+        GameObject pp = GameObject.Find("ParticlePainter");
+        ParticlePainter pps = pp.GetComponent <ParticlePainter> ();
+        pps.ChangeOtherColor(otherColor);
+   }
    ```
+   And eventually the Vector4 is assigned to the otherColor variable in ParticlePainter by calling the function ChangeOtherColor in the ParticlePainter script.
 
-4. [Package](https://docs.unity3d.com/Manual/HOWTO-exportpackage.html) everything together. Once we had a working scene, we wanted to put together in a handy package, with just the elements we needed. [It turned out](https://answers.unity.com/questions/32745/quick-is-it-possible-to-export-package-and-scene.html) to be simple and effective! 
+5. [Package](https://docs.unity3d.com/Manual/HOWTO-exportpackage.html) everything together. Once we had a working scene, we wanted to put together in a handy package, with just the elements we needed. [It turned out](https://answers.unity.com/questions/32745/quick-is-it-possible-to-export-package-and-scene.html) to be simple and effective! 
 
 ![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/popcourse.gif)
 
