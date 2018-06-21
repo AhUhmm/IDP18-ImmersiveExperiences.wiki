@@ -1,6 +1,6 @@
 The plan for Thursday morning was clear - debugging the script and finalise the concept of code. We already knew that we will use Unity to create scenes > ArKit to create AR environment > XCode to compile apps on mobile devices > Spacebrew.cc to communicate between devices and create the shared AR experience.
 
-Our biggest questions we were trying to solve today:
+**Our biggest questions we were trying to solve today:**
 
 1. [Event listeners in Unity](https://forum.unity.com/threads/how-to-addlistener-featuring-an-argument.266934/)
 
