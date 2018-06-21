@@ -26,4 +26,11 @@ After compiling everything to Xcode we used a JavaScript multiple string subscri
 
 **Our further steps:**
 * Test it with people in a natural environment (design questions, interactions)
-* 
+* Try to load the local Spacebrew server using Raspberry PI
+* GUI > improve button element
+* UI > I/O HSV Colour picker + Touchevent to draw
+* Occlusion 
+* World Map
+* Lifetime of a particle system
+* Speed of drawing = pressure (size of a particle system)
+* Further concept
