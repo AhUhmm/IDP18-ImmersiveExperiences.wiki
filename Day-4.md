@@ -47,7 +47,9 @@ at line 33. That's because the color of the particle systems gets updated in ano
    ```
    And eventually the Vector4 is assigned to the otherColor variable in ParticlePainter by calling the function ChangeOtherColor in the ParticlePainter script.
 
-5. [Package](https://docs.unity3d.com/Manual/HOWTO-exportpackage.html) everything together. Once we had a working scene, we wanted to put together in a handy package, with just the elements we needed. [It turned out](https://answers.unity.com/questions/32745/quick-is-it-possible-to-export-package-and-scene.html) to be simple and effective! 
+5. **Package everything together.**
+
+   Once we had a working scene, we wanted to put everything together in a handy [package](https://docs.unity3d.com/Manual/HOWTO-exportpackage.html), with just the elements we needed. [It turned out](https://answers.unity.com/questions/32745/quick-is-it-possible-to-export-package-and-scene.html) to be simple and effective! 
 
 ![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/popcourse.gif)
 
