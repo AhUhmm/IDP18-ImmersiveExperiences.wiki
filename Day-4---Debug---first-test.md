@@ -3,8 +3,8 @@ The plan for Thursday morning was clear - debugging the script and finalise the 
 Our biggest questions we where trying to solve today:
 
 1.[Event listeners in Unity](https://forum.unity.com/threads/how-to-addlistener-featuring-an-argument.266934/)
-2.[]() asd
-3.[]() asd
+2.[TEST](https://forum.unity.com/threads/how-to-addlistener-featuring-an-argument.266934/)
+3.[TEST](https://forum.unity.com/threads/how-to-addlistener-featuring-an-argument.266934/)
 
 ![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/popcourse.gif)
 
