@@ -18,15 +18,11 @@ The prototype for Friday will be a shared AR scene where people will be able to 
 
 ** A description of how the code works: **
 
+Text and notes how the code works
 
+![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/fahmida.gif)
+![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/Day_04.gif)
 
-
-
-
-
-
-How the code works:
-
-GIF 
-
-Our plan for tomorrow
+**Our further steps:**
+* Test it with people in a natural environment (design questions, interactions)
+* 
