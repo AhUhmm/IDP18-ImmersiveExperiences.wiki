@@ -22,7 +22,6 @@ Spacebrew Events and Particle painter
 
 After compiling everything to Xcode we used a JavaScript multiple string subscriber ([get the code](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/Spacebrew-js-MultipleStringSubsbcriber)) for Spacebrew to log values we are sending. 
 
-![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/fahmida.gif)
 ![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/Day_04.gif)
 
 **Our further steps:**
