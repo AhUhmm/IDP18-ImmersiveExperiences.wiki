@@ -3,7 +3,7 @@ This is a page dedicated for documentation of shared experience project SpacePai
 * [Day 1 - Ideation](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/wiki/Day-1)
 * [Day 2 - Concept](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/wiki/Day-2)
 * [Day 3 - Start building, first iterations](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/wiki/Day-3)
-* [Day 4 - Debug and a first test](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/wiki/Day-4-debug-and-first-test)
+* [Day 4 - Debug and a first test](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/wiki/Day-4)
 
 ![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/fahmida.gif)
 
