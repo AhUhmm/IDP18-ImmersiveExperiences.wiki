@@ -127,7 +127,7 @@ So to specify the camera usage in Unity you have to go in **Edit > Project Setti
     }
    ```
 
-In the end we adde another instance of the drawing function into the Update function that only happen if this iPad is in viewing mode and the other iPad is in drawing mode.
+   In the end we adde another instance of the drawing function into the Update function that only happen if this iPad is in viewing mode and the other iPad is in drawing mode.
 
    ```C#
    if(otherPaintMode == 2 && paintMode == 0 && frameUpdated) {
