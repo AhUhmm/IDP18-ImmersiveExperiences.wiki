@@ -7,7 +7,7 @@ This is a page dedicated for documentation of shared experience project SpacePai
 
 ![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/fahmida.gif)
 
-![](https://github.com/orlatom/X/1fed.gif)
+![](https://github.com/orlatom/X/Fed1.gif)
 
-![](https://github.com/orlatom/X/1ann.gif)
+![](https://github.com/orlatom/X/Ann1.gif)
 
