@@ -7,7 +7,7 @@ The plan for Thursday morning was clear - debugging the script and finalise the 
    During the week we faced several times a camera boot problem with custom unity scenes uploaded on the iPads. We discovered that the problem was due to a lack of description for the camera usage in Unity, this information is essential to iOS to boot the camera.
 So to specify the camera usage in Unity you have to go in **Edit > Project Settings > Player** and in the **Other Settings** tab add a description in the Camera Usage Description box.
 
-![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/Camera%20Usage.png)
+![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/Setting_camera_usage.png)
 
 2. **Serialize particle position and parse it back.**
 
