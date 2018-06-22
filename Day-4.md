@@ -37,7 +37,7 @@ So to specify the camera usage in Unity you have to go in **Edit > Project Setti
    }
    ```
 
-Then in Spacebrew script we added the function _sendParticle_ to upload the string on spacebrew.
+   Then in Spacebrew script we added the function _sendParticle_ to upload the string on spacebrew.
 
    ```C#
    public void sendParticle(string position) { //send to spacebrew the 3 values of Vector3 position as 1 string
@@ -65,6 +65,57 @@ Then in Spacebrew script we added the function _sendParticle_ to upload the stri
          currentPaintVertices.Add (currentPosition);
       }
       frameUpdated = true;
+   }
+   ```
+
+  Another thing to send from one iPad to the other through Spacebrew is the button state, meaning basically if the other iPad is drawing or not. We did this to separate the drawing from the viewing state. So when one iPad is drawing the other iPad should be in a not drawing mode.
+
+To do this we just took the value of the button state and convert into a String to be uploaded on Spacebrew.
+
+   ```C#
+    void OnGUI()
+    {
+        string modeString = paintMode == 0 ? "OFF" : (paintMode == 1 ? "PICK" : "PAINT");
+        if (GUI.Button(new Rect(Screen.width -100.0f, 0.0f, 100.0f, 50.0f), modeString))
+         {
+            paintMode = (paintMode + 1) % 3;
+            string button = paintMode.ToString(); //convert the button value into a string
+            GameObject go = GameObject.Find("SpacebrewObject");
+            SpacebrewEvents client = go.GetComponent <SpacebrewEvents> ();
+            client.sendButton(button); //send to spacebrew script to be uploaded
+            colorPicker.gameObject.SetActive (paintMode == 1);
+            if (paintMode == 2)
+                RestartPainting ();
+         }
+        
+    }
+   ```
+
+   Then on Spacebrew script we sent the value.
+
+   ```C#
+   public void sendButton(string _button) { //send to spacebrew the values of the button
+      sbClient.sendMessage("buttonUp","string", _button);
+   }
+   ```
+
+   To parse it back on the other iPad we added a listener, send the value the the Particle script and also checked if the other iPad goes into drawing mode then start a new Particle System.
+
+   ```C#
+   if(_msg.name == "buttonDown") {
+      int otherButton = int.Parse(_msg.value); //transform the value of the button from string to int
+      GameObject go3 = GameObject.Find("ParticlePainter");
+      ParticlePainter client3 = go3.GetComponent <ParticlePainter> ();
+      client3.transferValues(otherButton); //send the button value to the particle script
+      if(otherButton != prevOtherButton) {
+      //if the first iPad just start drawing then call the RestartPainting function
+      //in the particle script in order to start a new array of particles
+         prevOtherButton = otherButton;
+         if(otherButton == 2) {
+            GameObject go = GameObject.Find("ParticlePainter");
+            ParticlePainter client = go.GetComponent <ParticlePainter> ();
+            client.RestartPainting();
+         }
    }
    ```
 
