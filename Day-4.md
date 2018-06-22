@@ -68,7 +68,7 @@ So to specify the camera usage in Unity you have to go in **Edit > Project Setti
    }
    ```
 
-  Another thing to send from one iPad to the other through Spacebrew is the button state, meaning basically if the other iPad is drawing or not. We did this to separate the drawing from the viewing state. So when one iPad is drawing the other iPad should be in a not drawing mode.
+   Another thing to send from one iPad to the other through Spacebrew is the button state, meaning basically if the other iPad is drawing or not. We did this to separate the drawing from the viewing state. So when one iPad is drawing the other iPad should be in a not drawing mode.
 
 To do this we just took the value of the button state and convert into a String to be uploaded on Spacebrew.
 
@@ -116,6 +116,38 @@ To do this we just took the value of the button state and convert into a String 
             ParticlePainter client = go.GetComponent <ParticlePainter> ();
             client.RestartPainting();
          }
+   }
+   ```
+
+Then we added the receiving function on the Particle script
+
+   ```C#
+    public void transferValues(int _buttonDown) { //the function that receive the button value from the spacebrew script and put it in a global variable
+        otherPaintMode = _buttonDown;
+    }
+   ```
+
+In the end we adde another instance of the drawing function into the Update function that only happen if this iPad is in viewing mode and the other iPad is in drawing mode.
+
+   ```C#
+   if(otherPaintMode == 2 && paintMode == 0 && frameUpdated) {
+       if ( currentPaintVertices.Count > 0) {
+           int numParticles = currentPaintVertices.Count;
+           ParticleSystem.Particle[] particles = new ParticleSystem.Particle[numParticles];
+           int index = 0;
+           foreach (Vector3 currentPoint in currentPaintVertices) {     
+               particles [index].position = currentPoint;
+               particles [index].startColor = currentColor;
+               particles [index].startSize = particleSize;
+               index++;
+           }
+           currentPS.SetParticles (particles, numParticles);
+       } else {
+           ParticleSystem.Particle[] particles = new ParticleSystem.Particle[1];
+           particles [0].startSize = 0.0f;
+           currentPS.SetParticles (particles, 1);
+       }
+       frameUpdated = false;
    }
    ```
 
