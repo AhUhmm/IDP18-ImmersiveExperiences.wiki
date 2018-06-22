@@ -12,7 +12,7 @@ So to specify the camera usage in Unity you have to go in **Edit > Project Setti
 
 2. **Serialize particle position and parse it back.**
 
-   In order to have a shared experience we had to send the position of every particle drawn from one iPad to the other iPad. To do that we first took the x y and z position of the last particle drawn from the drawing iPad and convert them into a String to be uploaded on Spacebrew, so we changed the ARFrameUpdated function in the ParticlePainter script like this.
+   In order to have a shared experience we had to send the position of every particle drawn from one iPad to the other iPad. To do that we first took the x y and z position from the Vector3 of last particle drawn from the drawing iPad and convert them into a String to be uploaded on Spacebrew, so we changed the ARFrameUpdated function in the ParticlePainter script like this.
 
    ```C#
    public void ARFrameUpdated(UnityARCamera camera)
@@ -37,7 +37,36 @@ So to specify the camera usage in Unity you have to go in **Edit > Project Setti
     }
    ```
 
+Then in Spacebrew script we added the function _sendParticle_ to upload the string on spacebrew.
 
+   ```C#
+   public void sendParticle(string position) { //send to spacebrew the 3 values of Vector3 position as 1 string
+		sbClient.sendMessage("particleUp","string", position);
+	}
+   ```
+
+Once the message is received on the other iPad, the string is parsed back into a Vector3 and sent to the particle script into a new function similar to the original ARFrameUpdated but that not takes the values from the hardware of iPad but uses the values of the other iPad to generate the new particle.
+
+   ```C#
+  if (_msg.name == "particleDown") {
+			string[] values = _msg.value.Split(' '); //split the string with the position of particle in 3 values x,y,z
+			Vector3 result = new Vector3(float.Parse(values[0]), float.Parse(values[1]), float.Parse(values[2])); //create the new Vector3 particle
+			GameObject go = GameObject.Find("ParticlePainter");
+            ParticlePainter client2 = go.GetComponent <ParticlePainter> ();
+			client2.otherARFrameUpdated(result); //send the position to the particle script to be added to to the array of particles created above
+		}
+   ```
+
+   ```C#
+    public void otherARFrameUpdated(Vector3 val) //the function that receive the position value of the particle from the spacebrew script and add a new particle in that position
+    {
+        Vector3 currentPosition = new Vector3(val.x,val.y,val.z);
+        if(otherPaintMode == 2 && paintMode == 0) {
+                currentPaintVertices.Add (currentPosition);
+            }
+            frameUpdated = true;
+    }
+   ```
 
 3. **Event listeners in Unity**
 
