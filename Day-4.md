@@ -119,7 +119,7 @@ To do this we just took the value of the button state and convert into a String 
    }
    ```
 
-Then we added the receiving function on the Particle script
+   Then we added the receiving function on the Particle script
 
    ```C#
     public void transferValues(int _buttonDown) { //the function that receive the button value from the spacebrew script and put it in a global variable
