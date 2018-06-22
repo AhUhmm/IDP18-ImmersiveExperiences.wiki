@@ -70,7 +70,7 @@ So to specify the camera usage in Unity you have to go in **Edit > Project Setti
 
    Another thing to send from one iPad to the other through Spacebrew is the button state, meaning basically if the other iPad is drawing or not. We did this to separate the drawing from the viewing state. So when one iPad is drawing the other iPad should be in a not drawing mode.
 
-To do this we just took the value of the button state and convert into a String to be uploaded on Spacebrew.
+   To do this we just took the value of the button state and convert into a String to be uploaded on Spacebrew.
 
    ```C#
     void OnGUI()
