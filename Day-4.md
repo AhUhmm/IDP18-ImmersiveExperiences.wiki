@@ -41,7 +41,7 @@ Then in Spacebrew script we added the function _sendParticle_ to upload the stri
 
    ```C#
    public void sendParticle(string position) { //send to spacebrew the 3 values of Vector3 position as 1 string
-	sbClient.sendMessage("particleUp","string", position);
+      sbClient.sendMessage("particleUp","string", position);
    }
    ```
 
