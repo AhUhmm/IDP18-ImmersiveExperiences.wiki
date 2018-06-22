@@ -41,7 +41,7 @@ Then in Spacebrew script we added the function _sendParticle_ to upload the stri
 
    ```C#
    public void sendParticle(string position) { //send to spacebrew the 3 values of Vector3 position as 1 string
-		sbClient.sendMessage("particleUp","string", position);
+	sbClient.sendMessage("particleUp","string", position);
    }
    ```
 
@@ -49,17 +49,17 @@ Then in Spacebrew script we added the function _sendParticle_ to upload the stri
 
    ```C#
   if (_msg.name == "particleDown") {
-			string[] values = _msg.value.Split(' '); //split the string with the position of particle in 3 values x,y,z
-			Vector3 result = new Vector3(float.Parse(values[0]), float.Parse(values[1]), float.Parse(values[2])); //create the new Vector3 particle
-			GameObject go = GameObject.Find("ParticlePainter");
-            ParticlePainter client2 = go.GetComponent <ParticlePainter> ();
-			client2.otherARFrameUpdated(result); //send the position to the particle script to be added to to the array of particles created above
+	string[] values = _msg.value.Split(' '); //split the string with the position of particle in 3 values x,y,z
+	Vector3 result = new Vector3(float.Parse(values[0]), float.Parse(values[1]), float.Parse(values[2])); //create the new Vector3 particle
+	GameObject go = GameObject.Find("ParticlePainter");
+        ParticlePainter client2 = go.GetComponent <ParticlePainter> ();
+	client2.otherARFrameUpdated(result); //send the position to the particle script to be added to to the array of particles created above
    }
    ```
 
    ```C#
-    public void otherARFrameUpdated(Vector3 val) //the function that receive the position value of the particle from the spacebrew script and add a new particle in that position
-    {
+   public void otherARFrameUpdated(Vector3 val) //the function that receive the position value of the particle from the spacebrew script and add a new particle in that position
+   {
         Vector3 currentPosition = new Vector3(val.x,val.y,val.z);
         if(otherPaintMode == 2 && paintMode == 0) {
                 currentPaintVertices.Add (currentPosition);
