@@ -48,24 +48,24 @@ Then in Spacebrew script we added the function _sendParticle_ to upload the stri
    Once the message is received on the other iPad, the string is parsed back into a Vector3 and sent to the particle script into a new function similar to the original ARFrameUpdated but that not takes the values from the hardware of iPad but uses the values of the other iPad to generate the new particle.
 
    ```C#
-		if (_msg.name == "particleDown") {
-			string[] values = _msg.value.Split(' '); //split the string with the position of particle in 3 values x,y,z
-			Vector3 result = new Vector3(float.Parse(values[0]), float.Parse(values[1]), float.Parse(values[2])); //create the new Vector3 particle
-			GameObject go = GameObject.Find("ParticlePainter");
-            ParticlePainter client2 = go.GetComponent <ParticlePainter> ();
-			client2.otherARFrameUpdated(result); //send the position to the particle script to be added to to the array of particles created above
-		}
+   if (_msg.name == "particleDown") {
+     string[] values = _msg.value.Split(' '); //split the string with the position of particle in 3 values x,y,z
+     Vector3 result = new Vector3(float.Parse(values[0]), float.Parse(values[1]), float.Parse(values[2])); //create the new Vector3 particle
+     GameObject go = GameObject.Find("ParticlePainter");
+     ParticlePainter client2 = go.GetComponent <ParticlePainter> ();
+     client2.otherARFrameUpdated(result); //send the position to the particle script to be added to to the array of particles created above
+   }
    ```
 
    ```C#
-    public void otherARFrameUpdated(Vector3 val) //the function that receive the position value of the particle from the spacebrew script and add a new particle in that position
-    {
-        Vector3 currentPosition = new Vector3(val.x,val.y,val.z);
-        if(otherPaintMode == 2 && paintMode == 0) {
-            currentPaintVertices.Add (currentPosition);
-        }
-        frameUpdated = true;
-    }
+   public void otherARFrameUpdated(Vector3 val) //the function that receive the position value of the particle from the spacebrew script and add a new particle in that position
+   {
+      Vector3 currentPosition = new Vector3(val.x,val.y,val.z);
+      if(otherPaintMode == 2 && paintMode == 0) {
+         currentPaintVertices.Add (currentPosition);
+      }
+      frameUpdated = true;
+   }
    ```
 
 3. **Event listeners in Unity**
