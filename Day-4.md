@@ -34,7 +34,7 @@ So to specify the camera usage in Unity you have to go in **Edit > Project Setti
             frameUpdated = true;
             previousPosition = currentPositon;
         }
-    }
+   }
    ```
 
 Then in Spacebrew script we added the function _sendParticle_ to upload the string on spacebrew.
@@ -42,10 +42,10 @@ Then in Spacebrew script we added the function _sendParticle_ to upload the stri
    ```C#
    public void sendParticle(string position) { //send to spacebrew the 3 values of Vector3 position as 1 string
 		sbClient.sendMessage("particleUp","string", position);
-	}
+   }
    ```
 
-Once the message is received on the other iPad, the string is parsed back into a Vector3 and sent to the particle script into a new function similar to the original ARFrameUpdated but that not takes the values from the hardware of iPad but uses the values of the other iPad to generate the new particle.
+   Once the message is received on the other iPad, the string is parsed back into a Vector3 and sent to the particle script into a new function similar to the original ARFrameUpdated but that not takes the values from the hardware of iPad but uses the values of the other iPad to generate the new particle.
 
    ```C#
   if (_msg.name == "particleDown") {
@@ -54,7 +54,7 @@ Once the message is received on the other iPad, the string is parsed back into a
 			GameObject go = GameObject.Find("ParticlePainter");
             ParticlePainter client2 = go.GetComponent <ParticlePainter> ();
 			client2.otherARFrameUpdated(result); //send the position to the particle script to be added to to the array of particles created above
-		}
+   }
    ```
 
    ```C#
@@ -65,7 +65,7 @@ Once the message is received on the other iPad, the string is parsed back into a
                 currentPaintVertices.Add (currentPosition);
             }
             frameUpdated = true;
-    }
+   }
    ```
 
 3. **Event listeners in Unity**
