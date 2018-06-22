@@ -9,7 +9,35 @@ So to specify the camera usage in Unity you have to go in **Edit > Project Setti
 
    ![](https://github.com/AhUhmm/IDP18-ImmersiveExperiences/blob/master/img/Setting_camera_usage.png)
 
+
 2. **Serialize particle position and parse it back.**
+
+   In order to have a shared experience we had to send the position of every particle drawn from one iPad to the other iPad. To do that we first took the x y and z position of the last particle drawn from the drawing iPad and convert them into a String to be uploaded on Spacebrew, so we changed the ARFrameUpdated function in the ParticlePainter script like this.
+
+   ```C#
+   public void ARFrameUpdated(UnityARCamera camera)
+    {
+        Matrix4x4 matrix = new Matrix4x4();
+        matrix.SetColumn(3, camera.worldTransform.column3);
+      
+        Vector3 currentPositon = UnityARMatrixOps.GetPosition(matrix) + (Camera.main.transform.forward * penDistance);
+        if (Vector3.Distance (currentPositon, previousPosition) > minDistanceThreshold) {
+            if (paintMode == 2) {
+                currentPaintVertices.Add (currentPositon);
+                StringBuilder sb = new StringBuilder(); //create a new stringBuilder object
+                //create a new string appending the values and dividing them with a space
+                sb.Append(currentPositon.x).Append(" ").Append(currentPositon.y).Append(" ").Append(currentPositon.z);
+                GameObject go = GameObject.Find("SpacebrewObject");
+                SpacebrewEvents client = go.GetComponent <SpacebrewEvents> ();
+                client.sendParticle(sb.ToString()); //send the string value of the stringBuilder object to the spacebrew script to be uploaded
+            }
+            frameUpdated = true;
+            previousPosition = currentPositon;
+        }
+    }
+   ```
+
+
 
 3. **Event listeners in Unity**
 
