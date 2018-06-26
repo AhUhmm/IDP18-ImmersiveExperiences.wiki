@@ -21,6 +21,6 @@ Step by step, how to setup a SpaceBrew server on RasPi from scratch.
 9. Set up a test server by following point 5 and 6 [here](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Setting-up-a-Spacebrew-Server-on-your-computer).
 10. To start the server automatically on boot edit the [crontab](https://www.raspberrypi.org/documentation/linux/usage/cron.md) by adding this line:
    
-`@reboot /usr/bin/node /home/pi/Mixed-Reality-Hardware-Toolkit/Spacebrew/spacebrew-master/node_server.js &`
+    `@reboot /usr/bin/node /home/pi/Mixed-Reality-Hardware-Toolkit/Spacebrew/spacebrew-master/node_server.js &`
 
-   Check that the path to the SpaceBrew node_server script is right.
+    Check that the path to the SpaceBrew node_server script is right.
