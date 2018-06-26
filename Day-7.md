@@ -15,6 +15,12 @@ Step by step, how to setup a SpaceBrew server on RasPi from scratch.
    On your mac go to the finder, press Command+K, connect to _afp://192.168.1.1_ (use your IP address instead).
 4. [SSH](https://www.raspberrypi.org/documentation/remote-access/ssh/README.md) into the Raspberry from the terminal.
 5. Copy MRHT
-6. Install [Node.js](https://nodejs.org/en/): `sudo apt-get install node` and check that has been installed properly by running `node -v`
+6. Install [Node.js](https://nodejs.org/en/): `sudo apt-get install node` , and check that has been installed properly by running `node -v`
 7. Install [Npm](https://www.npmjs.com/): `sudo apt-get install npm`
 8. [cd](https://www.raspberrypi.org/documentation/linux/usage/commands.md) into the spacebrew-master folder and run: `npm install` to install the dependencies.
+9. Set up a test server by following point 5 and 6 [here](https://github.com/Sensorycc/Mixed-Reality-Hardware-Toolkit/wiki/Setting-up-a-Spacebrew-Server-on-your-computer).
+10. To start the server automatically on boot edit the [crontab](https://www.raspberrypi.org/documentation/linux/usage/cron.md) by adding this line:
+   
+    `@reboot /usr/bin/node /home/pi/Mixed-Reality-Hardware-Toolkit/Spacebrew/spacebrew-master/node_server.js &`
+
+    Check that the path to the SpaceBrew node_server script is right.
